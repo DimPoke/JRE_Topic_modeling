@@ -1,3 +1,15 @@
+"""
+Scraping the Joe Rogan Experience transcripts with speaker labels using SpotifyScraper.
+
+AI usage: Claude (Anthropic) was used in October 2026 to:
+- Brainstorm and research literature on how text can automatically be split into meaningful chunks
+- Research where transcripts with speaker labels for JRE can be found
+- Generate the initial code for this script
+- Troubleshoot errors with pathes, encoding and API integration
+
+The code was reviewed and adjusted by CW.
+"""
+
 import json
 import csv
 from pathlib import Path
