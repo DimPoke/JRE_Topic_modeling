@@ -1,7 +1,7 @@
 """
 Scraping the Joe Rogan Experience transcripts with speaker labels using SpotifyScraper.
 
-AI usage: Claude (Anthropic) was used in October 2026 to:
+AI usage: Claude (Anthropic) was used in September/October 2026 to:
 - Brainstorm and research literature on how text can automatically be split into meaningful chunks
 - Research where transcripts with speaker labels for JRE can be found
 - Generate the initial code for this script
@@ -81,10 +81,10 @@ with SpotifyClient(cookies=str(cookies_path)) as client:
                     "turns": turns
                 }, f, indent=1, ensure_ascii=False)
             
-            print(f"[{i+1}/{len(episodes)}] {filename} ✓")
+            print(f"[{i+1}/{len(episodes)}] {filename} DONE")
         
         except Exception as e:
-            print(f"[{i+1}/{len(episodes)}] {filename} ✗ {type(e).__name__}: {e}")
+            print(f"[{i+1}/{len(episodes)}] {filename} ERROR {type(e).__name__}: {e}")
         
         # Rate limit
         time.sleep(0.01)
