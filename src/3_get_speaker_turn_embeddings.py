@@ -13,8 +13,8 @@ from pathlib import Path
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-processed_dir = Path("data/processed_transcripts")
-embeddings_dir = Path("data/speaker_turn_embeddings")
+processed_dir = Path("data/processed_transcripts/speaker_turn_split")
+embeddings_dir = Path("data/embeddings/speaker_turn_embeddings")
 embeddings_dir.mkdir(parents=True, exist_ok=True)
 
 model = SentenceTransformer("all-MiniLM-L6-v2")

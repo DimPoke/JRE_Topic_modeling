@@ -15,7 +15,7 @@ from nltk.tokenize import sent_tokenize
 nltk.download("punkt_tab", quiet=True)  # use "punkt" on nltk < 3.9
 
 raw_dir = Path("data/raw_transcripts")
-output_dir = Path("data/processed_transcripts")
+output_dir = Path("data/processed_transcripts/speaker_turn_split")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
