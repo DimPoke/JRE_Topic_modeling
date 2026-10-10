@@ -4,7 +4,7 @@ Processing transcripts to collect speaker turns for same speaker.
 AI usage: Claude (Anthropic) was used in October 2026 to:
 - Generate the initial code for this script
 
-The code was reviewed and adjusted by CW.
+The code was reviewed and changed by CW.
 """
 import json
 from pathlib import Path
@@ -93,8 +93,8 @@ for json_file in raw_dir.glob("*.json"):
 
         for turn in turns:
             line = turn["text"]
-            if turn["speaker"] is None:
-                line = "(None) " + line
+            #if turn["speaker"] is None:
+            #    line = "(None) " + line
             f.write(line.replace("\n", " ") + "\n")
 
     unit = "sentences" if unlabelled else "turns"
