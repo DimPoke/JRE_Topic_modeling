@@ -16,7 +16,7 @@ processed_dir = Path("data/processed_transcripts/chunk_split")
 embeddings_dir = Path("data/embeddings/chunk_embeddings")
 embeddings_dir.mkdir(parents=True, exist_ok=True)
 
-model = SentenceTransformer("all-MiniLM-L6-v2")
+model = SentenceTransformer("all-MiniLM-L6-v2", backend="onnx")
 
 for jsonl_file in processed_dir.glob("*.jsonl"):
 
