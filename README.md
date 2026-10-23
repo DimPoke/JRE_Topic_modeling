@@ -1,4 +1,5 @@
 # DataInTheWild-Group-GlobalData
+
 This is a private repository of Group GlobalData for our project in the Data in the Wild course at ITU.
 
 ## Data
@@ -7,7 +8,29 @@ Data is shared in the data/ folder on the [drive](https://drive.google.com/drive
 ## Setting up packages
 Let's use Python version 3.11, to make sure code runs the same for everyone.
 
-To install necesary packages, run ```pip install -r requirements.txt```.
+### Windows
 
-After pip installing a new package, add it to requirements.txt with ```pip freeze > requirements.txt```.
+Install the Windows requirements file:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Intel macOS
+
+On Intel macOS, install the platform lock file:
+
+```bash
+python -m pip install -r requirements/macos-intel.txt
+```
+
+See [`docs/dependency-management.md`](docs/dependency-management.md) for the
+platform compatibility notes and dependency update workflow.
+
+## Documentation
+
+- [`docs/codebase-guide.md`](docs/codebase-guide.md) explains the current data
+  pipeline, scripts, notebooks, metrics, file formats, and limitations.
+- [`docs/dependency-management.md`](docs/dependency-management.md) explains the
+  platform-specific Python environments and lock files.
 

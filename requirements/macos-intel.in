@@ -1,0 +1,12 @@
+-r base.in
+
+# Intel macOS compatibility pins. Newer releases in the Windows snapshot do
+# not publish Python 3.11 wheels for this platform.
+llvmlite==0.44.0
+ml-dtypes==0.5.4
+numba==0.61.2
+numpy==1.26.4
+onnx==1.23.2
+onnxruntime==1.23.2
+pyarrow==25.0.1
+torch==2.2.2
