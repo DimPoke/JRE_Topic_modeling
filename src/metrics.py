@@ -27,6 +27,7 @@ def topic_diversity(topic_model, top_n=10):
         words.extend(word for word, _ in topic_words[:top_n])
     return len(set(words)) / len(words)
 
+
 def topic_coherence(topic_model, documents):
     
     # Preprocess docs the same way BERTopic's vectorizer did (tokenized)
