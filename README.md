@@ -1,5 +1,4 @@
-# DataInTheWild-Group-GlobalData
-
+# JRE_Topic_modeling
 This is a private repository of Group GlobalData for our project in the Data in the Wild course at ITU.
 
 ## Data
