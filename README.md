@@ -21,16 +21,6 @@ python -m pip install -r requirements.txt
 On Intel macOS, install the platform lock file:
 
 ```bash
-python -m pip install -r requirements/macos-intel.txt
+python -m pip install -r requirements-macos-intel.txt
 ```
-
-See [`docs/dependency-management.md`](docs/dependency-management.md) for the
-platform compatibility notes and dependency update workflow.
-
-## Documentation
-
-- [`docs/codebase-guide.md`](docs/codebase-guide.md) explains the current data
-  pipeline, scripts, notebooks, metrics, file formats, and limitations.
-- [`docs/dependency-management.md`](docs/dependency-management.md) explains the
-  platform-specific Python environments and lock files.
 
