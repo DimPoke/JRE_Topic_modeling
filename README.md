@@ -25,30 +25,6 @@ python -m pip install -r requirements-macos-intel.txt
 
 ## Repository walkthrough
 
-The project processes podcast transcripts and uses BERTopic to identify common
-topics. It compares two ways of representing the transcripts: individual
-speaker turns and larger text chunks.
-
-```text
-Episode metadata
-      |
-      v
-1. Scrape transcripts -> 2. Merge speaker turns
-                                  |
-                  +---------------+---------------+
-                  |                               |
-                  v                               v
-        3. Embed speaker turns          4. Create text chunks
-                  |                               |
-                  v                               v
-      Speaker-turn BERTopic             5. Embed text chunks
-                                                  |
-                                                  v
-                                        Chunk-level BERTopic
-```
-
-### Project structure
-
 - `src/`
   Contains the five numbered preprocessing scripts. The numbering indicates
   the order of the shared pipeline and its two analysis branches.
@@ -65,18 +41,36 @@ Episode metadata
   configuration.
 - `data/`
   Stores episode metadata and topics data, but not transcripts (due to copyright) or embeddings (due to large file sizes). 
-  To recreate transcripts, run 'src/1_scrape_spotify_transcripts.py' and 'src/2_merge_speaker_turns'. To get chunk embeddings, then run 'src/4_create_chunks.py' and 'src/5_get_chunk_embeddings.py'. For speaker turn embeddings, instead run 'src/3_get_speaker_turn_embeddings.py'. Afterwards, project results can be recreated by running the various jupyter notebooks in 'notebooks'.
-  
+  To recreate transcripts and embeddings needed to run BERTopic, see the processing workflow below.
+
 - `requirements.txt`
-  Contains the Windows Python environment.
+  Contains the Windows Python environment packages.
+
 - `requirements-macos-intel.txt`
   Contains the Python environment for Intel macOS.
 
 ### Processing workflow
-
+Here are the dependencies for the data collection and processing steps:
+  ```text
+  Episode metadata
+        |
+        v
+  1. Scrape transcripts -> 2. Merge speaker turns
+                                    |
+                    +---------------+---------------+
+                    |                               |
+                    v                               v
+          3. Embed speaker turns          4. Create text chunks
+                    |                               |
+                    v                               v
+        Speaker-turn BERTopic             5. Embed text chunks
+                                                    |
+                                                    v
+                                          Chunk-level BERTopic
+  ```
 1. `1_scrape_spotify_transcripts.py` reads the episode list from
-   `data/episode data/jre_episodes_clean.csv` and uses `env/cookies.txt` to
-   retrieve transcripts from Spotify. It saves one JSON file per episode in
+   `data/episode data/jre_episodes_clean.csv` and uses a Netscape HTTP Cookie File `env/cookies.txt` to
+   retrieve transcripts from Spotify with a logged-in account. It saves one JSON file per episode in
    `data/raw_transcripts/`, including the episode metadata, transcript text,
    timestamps, and available speaker labels.
 2. `2_merge_speaker_turns.py` combines consecutive transcript lines from the
