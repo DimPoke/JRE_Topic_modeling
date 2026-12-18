@@ -29,14 +29,20 @@ python -m pip install -r requirements-macos-intel.txt
 - `src/metrics.py`
   Provides topic-diversity and topic-coherence functions for comparing fitted
   models.
-- `notebooks/BERTopic_speaker_turns.ipynb`
-  Trains and explores a model in which each speaker turn is treated as a
-  document.
-- `notebooks/BERTopic_kaggle_gpu.ipynb`
-  Trains and explores the chunk-level model in a Kaggle GPU environment.
 - `notebooks/BERTopic_test.ipynb`
   Uses a smaller example dataset to test the BERTopic workflow and model
   configuration.
+- `notebooks/BERTopic_speaker_turns.ipynb`
+  Trains and explores a model in which each speaker turn is treated as a
+  document.
+- `bert-topic_hyperparameter_testing.ipynb`
+  Grid search over UMAP and HDBSCAN hyperparameters (`n_neighbors`, `n_components`, `min_samples`, `min_cluster_size`), done on Kaggle GPUs. Saves one model per setting.
+- `chunks_model_evaluation.ipynb`
+  Compares the chunk-based models with the same metrics, to pick the final model and save it.
+- `hierarchical_topics.ipynb`
+  Builds a topic hierarchy for the final model, visualizes it, merges topics below a distance threshold and fine-tunes topic words with KeyBERT.
+- `topic_dates.ipynb`
+  Links each topic to the release dates of the episodes its chunks come from, and plots topics over time.
 - `data/`
   Stores episode metadata and topics data, but not transcripts (due to copyright) or embeddings (due to large file sizes). 
   To recreate transcripts and embeddings needed to run BERTopic, see the processing workflow below.
@@ -47,7 +53,7 @@ python -m pip install -r requirements-macos-intel.txt
 - `requirements-macos-intel.txt`
   Contains the Python environment for Intel macOS.
 
-### Processing workflow
+## Processing workflow
 Here are the dependencies for the data collection and processing steps:
   ```text
   Episode metadata
