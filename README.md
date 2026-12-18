@@ -6,15 +6,13 @@ It was built by Andreea Rosu, Christian Weidemann, Dmytro Stavnychyi, László I
 The following package requirements assume Python version 3.11.
 
 ### Windows
-
-Install the Windows requirements file:
+Install the Windows Python package requirements file:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
 ### Intel macOS
-
 On Intel macOS, install the platform lock file:
 
 ```bash
@@ -23,37 +21,16 @@ python -m pip install -r requirements-macos-intel.txt
 
 ## Repository walkthrough
 
-- `src/`
-  Contains the five numbered preprocessing scripts. The numbering indicates
-  the order of the shared pipeline and its two analysis branches.
-- `src/metrics.py`
-  Provides topic-diversity and topic-coherence functions for comparing fitted
-  models.
-- `notebooks/BERTopic_test.ipynb`
-  Uses a smaller example dataset to test the BERTopic workflow and model
-  configuration.
-- `notebooks/BERTopic_speaker_turns.ipynb`
-  Trains and explores a model in which each speaker turn is treated as a
-  document.
-- `bert-topic_hyperparameter_testing.ipynb`
-  Grid search over UMAP and HDBSCAN hyperparameters (`n_neighbors`, `n_components`, `min_samples`, `min_cluster_size`), done on Kaggle GPUs. Saves one model per setting.
-- `chunks_model_evaluation.ipynb`
-  Compares the chunk-based models with the same metrics, to pick the final model and save it.
-- `hierarchical_topics.ipynb`
-  Builds a topic hierarchy for the final model, visualizes it, merges topics below a distance threshold and fine-tunes topic words with KeyBERT.
-- `topic_dates.ipynb`
-  Links each topic to the release dates of the episodes its chunks come from, and plots topics over time.
+### Data
 - `data/`
   Stores episode metadata and topics data, but not transcripts (due to copyright) or embeddings (due to large file sizes). 
   To recreate transcripts and embeddings needed to run BERTopic, see the processing workflow below.
 
-- `requirements.txt`
-  Contains the Windows Python environment packages.
+### Data collection and processing
+- `src/`
+  Contains the five numbered preprocessing scripts. The numbering indicates
+  the order of the shared pipeline and its two analysis branches.
 
-- `requirements-macos-intel.txt`
-  Contains the Python environment for Intel macOS.
-
-## Processing workflow
 Here are the dependencies for the data collection and processing steps:
   ```text
   Episode metadata
@@ -93,4 +70,29 @@ Here are the dependencies for the data collection and processing steps:
 5. `5_get_chunk_embeddings.py` creates embeddings for the chunk documents and
    saves them in `data/embeddings/chunk_embeddings/` for use in
    `BERTopic_kaggle_gpu.ipynb`.
+
+### Topic modeling
+
+The 'notebooks/' folder contains topic modeling experiments:
+- `notebooks/BERTopic_test.ipynb`
+  Uses a smaller example dataset to test the BERTopic workflow and model
+  configuration.
+- `notebooks/BERTopic_speaker_turns.ipynb`
+  Trains and explores a model in which each speaker turn is treated as a
+  document.
+- `notebooks/bert-topic_hyperparameter_testing.ipynb`
+  Grid search over UMAP and HDBSCAN hyperparameters (`n_neighbors`, `n_components`, `min_samples`, `min_cluster_size`), done on Kaggle GPUs. Saves one model per setting.
+- `notebooks/chunks_model_evaluation.ipynb`
+  Compares the chunk-based models with the same metrics, to pick the final model and save it.
+- `notebooks/hierarchical_topics.ipynb`
+  Builds a topic hierarchy for the final model, visualizes it, merges topics below a distance threshold and fine-tunes topic words with KeyBERT.
+- `notebooks/topic_dates.ipynb`
+  Links each topic to the release dates of the episodes its chunks come from, and plots topics over time.
+- `src/metrics.py`
+  Provides topic-diversity and topic-coherence functions for comparing fitted
+  models.
+
+
+
+
 
