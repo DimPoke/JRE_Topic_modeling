@@ -1,4 +1,9 @@
-data/
 .venv/
 env/
 *.zip
+
+# Excluding embeddings and copyrighted transcripts
+data/embeddings/
+data/raw_transcripts/
+data/processed_transcripts/
+data/topics/testing/

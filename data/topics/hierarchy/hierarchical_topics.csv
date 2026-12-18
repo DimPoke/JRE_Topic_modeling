@@ -1,0 +1,93 @@
+Parent_ID,Parent_Name,Topics,Child_Left_ID,Child_Left_Name,Child_Right_ID,Child_Right_Name,Distance
+184,don_like_yeah_know_just,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92]",182,don_like_yeah_know_just,183,don_like_know_people_yeah,1.9307160515731634
+183,don_like_know_people_yeah,"[5, 8, 9, 10, 12, 13, 14, 15, 16, 18, 19, 20, 21, 23, 24, 25, 27, 30, 31, 32, 34, 35, 36, 37, 39, 40, 41, 42, 43, 44, 47, 49, 52, 53, 54, 55, 56, 57, 60, 62, 65, 68, 71, 72, 73, 74, 79, 80, 82, 83, 85, 87, 91, 92]",181,don_people_like_know_think,159,don_dog_yeah_like_bear,1.7959822772984193
+182,don_like_yeah_know_just,"[0, 1, 2, 3, 4, 6, 7, 11, 17, 22, 26, 28, 29, 33, 38, 45, 46, 48, 50, 51, 58, 59, 61, 63, 64, 66, 67, 69, 70, 75, 76, 77, 78, 81, 84, 86, 88, 89, 90]",175,don_people_know_like_yeah,180,don_like_yeah_know_just,1.5944333407102402
+181,don_people_like_know_think,"[5, 8, 9, 10, 12, 14, 15, 16, 18, 19, 21, 23, 24, 27, 30, 31, 34, 35, 36, 37, 39, 41, 42, 43, 47, 49, 52, 54, 55, 56, 57, 62, 65, 68, 71, 72, 73, 79, 80, 83, 85, 87, 91]",174,don_car_like_yeah_think,179,don_people_know_like_think,1.460043593420543
+180,don_like_yeah_know_just,"[0, 1, 2, 6, 7, 17, 22, 45, 46, 48, 50, 51, 58, 59, 61, 64, 69, 70, 75, 76, 77, 78, 81, 84, 89]",178,don_like_yeah_know_just,161,don_women_porn_gay_woman,1.2683253848449763
+179,don_people_know_like_think,"[8, 15, 18, 19, 23, 24, 27, 30, 31, 34, 35, 36, 37, 39, 41, 42, 43, 47, 52, 54, 55, 56, 57, 62, 65, 71, 72, 73, 79, 83, 85, 87]",177,don_people_know_like_think,176,don_people_know_war_gun,1.1750552293378624
+178,don_like_yeah_know_just,"[0, 1, 2, 6, 7, 22, 45, 46, 50, 51, 58, 59, 61, 70, 75, 76, 77, 78, 89]",170,don_fight_like_yeah_just,168,don_like_yeah_know_just,1.1250165457462444
+177,don_people_know_like_think,"[8, 15, 18, 19, 23, 27, 30, 31, 34, 39, 47, 54, 55, 56, 57, 65, 72, 73, 83, 85]",171,don_china_people_money_know,173,don_people_like_know_think,1.012575474077174
+176,don_people_know_war_gun,"[24, 35, 36, 37, 41, 42, 43, 52, 62, 71, 79, 87]",162,don_war_israel_russia_ukraine,164,don_gun_guns_cops_police,1.0083661502157457
+175,don_people_know_like_yeah,"[3, 4, 11, 26, 28, 29, 33, 38, 63, 66, 67, 86, 88, 90]",155,don_marijuana_weed_psychedelic_know,172,don_vaccine_covid_people_know,0.9783119347408271
+174,don_car_like_yeah_think,"[5, 9, 10, 12, 14, 16, 21, 49, 68, 80, 91]",167,don_car_like_yeah_ai,153,don_bigfoot_years_egypt_pyramid,0.9656469331791204
+173,don_people_like_know_think,"[8, 15, 18, 19, 30, 31, 39, 47, 56, 73, 85]",158,don_kids_write_life_know,169,don_people_think_like_trump,0.9141805613343902
+172,don_vaccine_covid_people_know,"[4, 28, 29, 33, 66, 86, 88, 90]",131,don_fat_diet_eat_vitamin,166,don_vaccine_covid_people_vaccines,0.8921429154155944
+171,don_china_people_money_know,"[23, 27, 34, 54, 55, 57, 65, 72, 83]",163,don_people_climate_know_mexico,152,don_china_bitcoin_chinese_money,0.8388849741016524
+170,don_fight_like_yeah_just,"[0, 7, 22, 46, 50, 51, 76, 77]",160,don_fight_guy_yeah_like,140,don_yoga_body_like_yeah,0.8122243875233842
+169,don_people_think_like_trump,"[8, 15, 18, 19, 47, 56, 85]",148,don_people_trump_think_twitter,97,don_religion_church_cult_scientology,0.7707497536952755
+168,don_like_yeah_know_just,"[1, 2, 6, 45, 58, 59, 61, 70, 75, 78, 89]",165,don_like_yeah_food_tattoo,141,don_like_yeah_comedy_movie,0.7635881625034815
+167,don_car_like_yeah_ai,"[5, 9, 10, 12, 14, 21, 80]",145,don_car_cars_phone_yeah,150,don_ai_universe_think_going,0.6975089594465061
+166,don_vaccine_covid_people_vaccines,"[4, 29, 33, 86, 90]",146,don_testosterone_steroids_drug_insurance,129,don_vaccine_covid_vaccines_virus,0.6844615432913526
+165,don_like_yeah_food_tattoo,"[45, 58, 59, 61, 89]",154,don_tattoo_smell_nose_tattoos,124,don_food_italian_like_english,0.6446913025811243
+164,don_gun_guns_cops_police,"[36, 37, 41, 42, 79]",118,don_cia_bullet_oswald_conspiracy,139,don_gun_guns_cops_police,0.637689066430099
+163,don_people_climate_know_mexico,"[23, 34, 54, 55, 72, 83]",157,don_mexico_people_homeless_border,121,don_climate_climate change_nuclear_carbon,0.6213539795471225
+162,don_war_israel_russia_ukraine,"[24, 35, 43, 52, 62, 71, 87]",142,don_israel_jews_hitler_gaza,151,don_russia_ukraine_war_putin,0.6180650053002695
+161,don_women_porn_gay_woman,"[17, 48, 64, 69, 81, 84]",149,don_women_porn_gay_trans,137,don_rape_abortion_sex_raped,0.6070464622237985
+160,don_fight_guy_yeah_like,"[0, 22, 46, 50]",96,don_fight_guy_ufc_yeah,111,don_pool_play_ball_gambling,0.5894185889182947
+159,don_dog_yeah_like_bear,"[13, 20, 25, 32, 40, 44, 53, 60, 74, 82, 92]",156,don_dog_bear_wolves_bow,128,don_fish_shark_yeah_sharks,0.5848076613854791
+158,don_kids_write_life_know,"[30, 31, 39, 73]",143,don_write_life_kids_like,73,school_debt_education_student_teachers,0.5604628873670489
+157,don_mexico_people_homeless_border,"[34, 54, 55, 72]",135,don_mexico_border_native_people,115,don_homeless_la_city_york,0.5549015362264298
+156,don_dog_bear_wolves_bow,"[20, 25, 32, 44, 60, 92]",144,don_dog_bear_wolves_bow,114,don_meat_pigs_vegan_eat,0.5429131631922444
+155,don_marijuana_weed_psychedelic_know,"[3, 11, 26, 38, 63, 67]",147,don_marijuana_weed_psychedelic_mushrooms,122,don_coffee_drink_wine_drinking,0.5382430772093308
+154,don_tattoo_smell_nose_tattoos,"[59, 61, 89]",89,tattoo_tattoos_tattooed_yeah_like,130,don_smell_nose_fart_farts,0.5297145299363188
+153,don_bigfoot_years_egypt_pyramid,"[16, 49, 68, 91]",94,don_bigfoot_bones_mammoth_neanderthal,119,don_egypt_pyramid_stone_years,0.5094918475460334
+152,don_china_bitcoin_chinese_money,"[27, 57, 65]",116,don_bitcoin_money_government_gold,27,china_chinese_theyre_government_taiwan,0.5088424488407498
+151,don_russia_ukraine_war_putin,"[24, 52, 62, 87]",133,don_russia_ukraine_putin_russian,62,war_military_seal_vietnam_seals,0.5057476754670118
+150,don_ai_universe_think_going,"[9, 10, 12, 80]",120,don_ai_universe_going_quantum,105,don_ufo_moon_ufos_aliens,0.4929201728362426
+149,don_women_porn_gay_trans,"[17, 48, 64, 84]",102,porn_don_dick_girl_like,123,don_women_gay_trans_woman,0.4912892948732026
+148,don_people_trump_think_twitter,"[8, 15, 19, 47, 85]",106,don_twitter_media_people_news,138,don_trump_president_people_white,0.4803963565227178
+147,don_marijuana_weed_psychedelic_mushrooms,"[3, 11, 38, 63]",101,don_psychedelic_mushrooms_psychedelics_dmt,98,don_marijuana_weed_smoke_smoking,0.4789119124416636
+146,don_testosterone_steroids_drug_insurance,"[29, 33, 86]",29,testosterone_steroids_test_testing_hormone,103,don_insurance_fentanyl_pharmaceutical_drug,0.4774120212413478
+145,don_car_cars_phone_yeah,"[5, 14, 21]",5,car_cars_drive_yeah_driving,132,don_phone_game_iphone_games,0.4735974928838667
+144,don_dog_bear_wolves_bow,"[20, 32, 44, 60]",20,bow_hunting_archery_arrow_deer,136,don_dog_bear_wolves_bears,0.4694894260456874
+143,don_write_life_kids_like,"[30, 31, 39]",39,write_book_writing_read_books,113,don_kids_life_know_like,0.4652927723746568
+142,don_israel_jews_hitler_gaza,"[35, 43, 71]",71,islam_muslims_muslim_religion_muhammad,126,don_israel_jews_hitler_gaza,0.4510942204419769
+141,don_like_yeah_comedy_movie,"[1, 2, 6, 70, 75, 78]",134,don_movie_music_song_like,112,don_comedy_podcast_like_yeah,0.4326520822302155
+140,don_yoga_body_like_yeah,"[7, 51, 76, 77]",77,climbing_climb_everest_skiing_mountain,127,don_yoga_body_like_yeah,0.42391870981951496
+139,don_gun_guns_cops_police,"[36, 37, 41]",107,don_cops_police_cop_prison,37,gun_guns_people_amendment_shootings,0.4154752699978951
+138,don_trump_president_people_white,"[8, 19, 85]",109,don_trump_president_biden_think,19,white_racist_black_racism_people,0.4020031638276828
+137,don_rape_abortion_sex_raped,"[69, 81]",69,rape_sex_raped_drunk_sexual,81,abortion_baby_womans_right choose_fetus,0.4016294479370117
+136,don_dog_bear_wolves_bears,"[32, 44, 60]",99,bear_wolves_don_bears_grizzly,32,dog_dogs_cat_cats_like,0.40130106400507026
+135,don_mexico_border_native_people,"[34, 54]",54,native_indians_indian_native americans_tribes,34,mexico_border_cartel_cartels_people,0.390661358833313
+134,don_movie_music_song_like,"[2, 6]",6,movie_movies_yeah_like_hes,2,music_song_songs_like_know,0.3901141881942749
+133,don_russia_ukraine_putin_russian,"[24, 52, 87]",24,ukraine_russia_putin_russian_war,104,don_iran_afghanistan_taliban_isis,0.3896622074840006
+132,don_phone_game_iphone_games,"[14, 21]",14,phone_iphone_apple_phones_google,21,game_games_video_quake_video games,0.3871844410896301
+131,don_fat_diet_eat_vitamin,"[28, 66, 88]",28,eat_diet_fat_eating_sugar,125,vitamin_cholesterol_don_saturated_fat,0.38584757633478195
+130,don_smell_nose_fart_farts,"[59, 61]",61,nose_ear_heart_sleep_blood,59,smell_fart_farts_pee_toilet,0.3825589418411255
+129,don_vaccine_covid_vaccines_virus,"[4, 90]",4,vaccine_covid_vaccines_virus_vaccinated,90,mask_masks_wear_wear mask_wearing,0.3819893002510071
+128,don_fish_shark_yeah_sharks,"[13, 40, 53, 74, 82]",13,fish_shark_sharks_dolphins_water,117,don_chimps_lion_chimp_monkey,0.37770749979721796
+127,don_yoga_body_like_yeah,"[7, 51, 76]",108,don_yoga_body_like_yeah,51,sauna_cold_breathing_minutes_breath,0.37727561744444765
+126,don_israel_jews_hitler_gaza,"[35, 43]",35,israel_gaza_israeli_palestine_war,43,hitler_jews_jewish_nazi_nazis,0.3544924259185791
+125,vitamin_cholesterol_don_saturated_fat,"[66, 88]",88,cholesterol_saturated_fat_heart_heart disease,66,vitamin_vitamins_sun_levels_zinc,0.3537049889564514
+124,don_food_italian_like_english,"[45, 58]",45,food_pizza_restaurant_bread_good,58,english_spanish_accent_italian_language,0.35342538356781006
+123,don_women_gay_trans_woman,"[17, 64]",64,gay_gay people_guys_gay guys_like,17,trans_women_woman_gender_men,0.34215664863586426
+122,don_coffee_drink_wine_drinking,"[26, 67]",26,drink_wine_drinking_alcohol_drunk,67,coffee_caffeine_drink_starbucks_cup,0.339921236038208
+121,don_climate_climate change_nuclear_carbon,"[23, 83]",83,fires_hurricane_earthquake_house_houses,23,climate_nuclear_climate change_carbon_oil,0.33561980724334717
+120,don_ai_universe_going_quantum,"[9, 12]",9,ai_robot_going_artificial_human,12,universe_quantum_earth_simulation_space,0.33468395471572876
+119,don_egypt_pyramid_stone_years,"[16, 91]",16,egypt_pyramid_stone_pyramids_stones,91,impact_ice_comet_evidence_meteor,0.33129799365997314
+118,don_cia_bullet_oswald_conspiracy,"[42, 79]",79,bullet_oswald_kennedy_harvey_lee,42,cia_conspiracy_snowden_nsa_government,0.32005584239959717
+117,don_chimps_lion_chimp_monkey,"[40, 53, 74, 82]",110,don_lion_alligator_lions_crocodiles,40,chimps_chimp_monkey_monkeys_chimpanzees,0.31934242271099306
+116,don_bitcoin_money_government_gold,"[57, 65]",65,money_government_tax_economy_banks,57,bitcoin_money_gold_currency_coin,0.3117052912712097
+115,don_homeless_la_city_york,"[55, 72]",72,homeless_homeless people_people_san francisco_francisco,55,la_york_new york_city_new,0.3089519739151001
+114,don_meat_pigs_vegan_eat,"[25, 92]",92,pigs_pig_wild_theyre_domestic,25,meat_vegan_eat_eating_diet,0.30405479669570923
+113,don_kids_life_know_like,"[30, 31]",31,life_youre_people_things_im,30,kids_parents_kid_dad_mom,0.2911871075630188
+112,don_comedy_podcast_like_yeah,"[1, 70, 75, 78]",100,don_comedy_podcast_like_yeah,70,ari_aris_hes_duncan_like,0.2894275512772892
+111,don_pool_play_ball_gambling,"[22, 50]",50,football_brain_players_game_head,22,pool_play_ball_gambling_golf,0.2817065715789795
+110,don_lion_alligator_lions_crocodiles,"[53, 74, 82]",82,chickens_eagle_chicken_eagles_owl,95,don_lion_alligator_lions_crocodiles,0.2804663932663497
+109,don_trump_president_biden_think,"[8, 85]",8,trump_president_biden_hes_think,85,left_conservative_liberal_wing_right,0.2779812216758728
+108,don_yoga_body_like_yeah,"[7, 76]",76,yoga_class_yoga class_hot_like,7,like_knee_stem_body_yeah,0.27756011486053467
+107,don_cops_police_cop_prison,"[36, 41]",36,prison_case_jail_judge_innocence,41,cops_police_cop_officers_people,0.27522969245910645
+106,don_twitter_media_people_news,"[15, 47]",15,twitter_social_people_social media_facebook,47,news_cnn_media_york times_fox,0.2719579339027405
+105,don_ufo_moon_ufos_aliens,"[10, 80]",10,ufo_ufos_aliens_know_alien,80,moon_landing_space_apollo_fake,0.2701925039291382
+104,don_iran_afghanistan_taliban_isis,"[52, 87]",52,afghanistan_taliban_isis_syria_war,87,iran_iranian_regime_nuclear_israel,0.26415926218032837
+103,don_insurance_fentanyl_pharmaceutical_drug,"[33, 86]",33,insurance_pharmaceutical_companies_healthcare_drug,86,fentanyl_heroin_oxycontin_pain_pills,0.2637019753456116
+102,porn_don_dick_girl_like,"[48, 84]",48,porn_sex_pornography_like_porn like,84,dick_penis_girl_girls_vagina,0.2613316774368286
+101,don_psychedelic_mushrooms_psychedelics_dmt,"[3, 63]",63,adderall_adhd_xanax_antidepressants_meth,3,psychedelic_mushrooms_psychedelics_dmt_experience,0.2568225860595703
+100,don_comedy_podcast_like_yeah,"[1, 75, 78]",78,joey_diaz_joey diaz_hes_joeys,93,don_comedy_podcast_like_yeah,0.2566989107135178
+99,bear_wolves_don_bears_grizzly,"[44, 60]",44,bear_bears_grizzly_black_cubs,60,wolves_wolf_elk_kill_theyre,0.24889862537384033
+98,don_marijuana_weed_smoke_smoking,"[11, 38]",11,marijuana_weed_hemp_pot_legal,38,cigarettes_smoke_smoking_cigarette_nicotine,0.2435547113418579
+97,don_religion_church_cult_scientology,"[18, 56]",18,religion_church_cult_catholic_bible,56,scientology_mormon_mexico_religion_church,0.23596006631851196
+96,don_fight_guy_ufc_yeah,"[0, 46]",46,shes_fight_holly_rhonda_amanda,0,fight_hes_guys_ufc_guy,0.22836089134216309
+95,don_lion_alligator_lions_crocodiles,"[53, 74]",74,lion_lions_mountain_mountain lion_tiger,53,alligator_crocodiles_snake_crocodile_snakes,0.22709476947784424
+94,don_bigfoot_bones_mammoth_neanderthal,"[49, 68]",68,bigfoot_sasquatch_real_believe_woods,49,bones_mammoth_neanderthal_homo_human,0.21600425243377686
+93,don_comedy_podcast_like_yeah,"[1, 75]",75,tony_kill tony_kill_hes_tonys,1,comedy_podcast_like_yeah_just,0.2055981159210205
