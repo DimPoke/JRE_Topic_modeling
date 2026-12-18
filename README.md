@@ -64,9 +64,9 @@ Episode metadata
   Uses a smaller example dataset to test the BERTopic workflow and model
   configuration.
 - `data/`
-  Stores episode metadata, downloaded transcripts, processed documents,
-  embeddings, and saved topic models. Large data files are shared separately
-  and are not stored on GitHub.
+  Stores episode metadata and topics data, but not transcripts (due to copyright) or embeddings (due to large file sizes). 
+  To recreate transcripts, run 'src/1_scrape_spotify_transcripts.py' and 'src/2_merge_speaker_turns'. To get chunk embeddings, then run 'src/4_create_chunks.py' and 'src/5_get_chunk_embeddings.py'. For speaker turn embeddings, instead run 'src/3_get_speaker_turn_embeddings.py'. Afterwards, project results can be recreated by running the various jupyter notebooks in 'notebooks'.
+  
 - `requirements.txt`
   Contains the Windows Python environment.
 - `requirements-macos-intel.txt`
