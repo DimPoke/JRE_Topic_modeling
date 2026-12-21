@@ -10,7 +10,7 @@ DATA_DIR = BASE_DIR / "data" / "topics"
 COUNTS_PATH = DATA_DIR / "release_dates_per_topic" / "topic_date_counts.csv"
 TOPICS_PATH = DATA_DIR / "topics.csv"
 HIERARCHY_PATH = DATA_DIR / "hierarchy" / "hierarchical_topics.csv"
-CONTROVERSIAL_PATH = BASE_DIR.parent / "Project" / "controversial_topics.xlsx"
+CONTROVERSIAL_PATH = DATA_DIR / "controversial_topics.xlsx"
 
 START_DATE = "2010-01-01"
 WINDOW = 8                   # 2-year rolling baseline (quarters)
