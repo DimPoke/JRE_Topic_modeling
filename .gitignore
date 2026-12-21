@@ -1,6 +1,7 @@
 .venv/
 env/
 *.zip
+__pycache__/
 
 # Excluding embeddings and copyrighted transcripts
 data/embeddings/
