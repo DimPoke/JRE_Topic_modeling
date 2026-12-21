@@ -11,29 +11,39 @@ q_tot = df.groupby("quarter")["n_chunks"].sum()
 q_con = df[df["is_controversial"]].groupby("quarter")["n_chunks"].sum()
 q_pct = (q_con / q_tot * 100).fillna(0)
 
-# Pre- vs. Post-2020 averages
-pre, post = df[df["year"] <= 2019], df[df["year"] >= 2020]
-pre_avg = pre[pre["is_controversial"]]["n_chunks"].sum() / pre["n_chunks"].sum() * 100
-post_avg = post[post["is_controversial"]]["n_chunks"].sum() / post["n_chunks"].sum() * 100
+# Three-period averages: 2010–2016, 2016–2020, 2020–2026 (non-overlapping half-open year intervals)
+periods = [
+    ("2010–2016", df["year"] < 2016, "2010-01-01", "2015-10-01", "2013-01-01", "#555555", "#444444", "#CCCCCC"),
+    ("2016–2020", (df["year"] >= 2016) & (df["year"] < 2020), "2016-01-01", "2019-10-01", "2018-01-01", "#B45309", "#9A4407", "#E6C79C"),
+    ("2020–2026", df["year"] >= 2020, "2020-01-01", "2026-07-01", "2023-04-01", "#8E1B1E", "#8E1B1E", "#E8B4B8"),
+]
+
+period_avgs = []
+for label, mask, start, end, mid, line_col, text_col, edge_col in periods:
+    sub = df[mask]
+    avg = sub[sub["is_controversial"]]["n_chunks"].sum() / sub["n_chunks"].sum() * 100
+    period_avgs.append((label, avg, start, end, mid, line_col, text_col, edge_col))
 
 fig, ax = plt.subplots(figsize=(11.5, 5.2), dpi=150)
 ax.plot(q_pct.index, q_pct, color="#C0392B", lw=2.2, zorder=3)
 ax.fill_between(q_pct.index, q_pct, color="#E74C3C", alpha=0.14, zorder=2)
 
-# Pre- vs. Post-2020 reference averages
-ax.hlines(pre_avg, pd.Timestamp("2010-01-01"), pd.Timestamp("2019-10-01"), colors="#555555", ls="--", lw=1.3, zorder=4)
-ax.hlines(post_avg, pd.Timestamp("2020-01-01"), pd.Timestamp("2026-07-01"), colors="#8E1B1E", ls="--", lw=1.3, zorder=4)
+# Subtle vertical dividers at period boundaries
+for boundary in ("2016-01-01", "2020-01-01"):
+    ax.axvline(pd.Timestamp(boundary), color="#CCCCCC", ls=":", lw=1.0, zorder=1)
 
+# Period reference averages
 pill = dict(boxstyle="round,pad=0.22", fc="white", ec="#E8B4B8", lw=0.6, alpha=0.94)
-ax.text(
-    pd.Timestamp("2010-04-01"), 11.5, f"2010–2019 Avg: {pre_avg:.1f}%",
-    fontsize=8.6, fontweight="bold", color="#444444",
-    bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="#CCCCCC", lw=0.6, alpha=0.94), zorder=6,
-)
-ax.text(
-    pd.Timestamp("2020-04-01"), 11.5, f"2020–2026 Avg: {post_avg:.1f}% (+{post_avg - pre_avg:.1f} pp)",
-    fontsize=8.6, fontweight="bold", color="#8E1B1E", bbox=pill, zorder=6,
-)
+prev_avg = None
+for label, avg, start, end, mid, line_col, text_col, edge_col in period_avgs:
+    ax.hlines(avg, pd.Timestamp(start), pd.Timestamp(end), colors=line_col, ls="--", lw=1.3, zorder=4)
+    txt = f"{label} Avg: {avg:.1f}%" if prev_avg is None else f"{label} Avg: {avg:.1f}%\n({avg - prev_avg:+.1f} pp)"
+    ax.text(
+        pd.Timestamp(mid), 10.5, txt,
+        fontsize=8.4, fontweight="bold", color=text_col, ha="center", va="center",
+        bbox=dict(boxstyle="round,pad=0.24", fc="white", ec=edge_col, lw=0.6, alpha=0.94), zorder=6,
+    )
+    prev_avg = avg
 
 # Highlight key event peaks
 events = [
